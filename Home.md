@@ -1,8 +1,6 @@
 # Welcome to the ZaysBetterLSPDFR wiki!
 Thanks for visiting the wiki, this will explain more on how to use the software.
 
-You are: /home/
-
 I have uploaded the first version of this mod on Friday at 04:11 PM
 
 I am suprised i have made it this far!
